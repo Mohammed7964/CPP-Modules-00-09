@@ -1,0 +1,24 @@
+NAME = sed_is_for_losers
+CC = c++
+CFLAGS = -Wall -Wextra -Werror -std=c++98
+
+SRCS = main.cpp Replace.cpp
+OBJS = $(SRCS:.cpp=.o)
+
+all: $(NAME)
+
+$(NAME): $(OBJS)
+	$(CC) $(CFLAGS) $(OBJS) -o $(NAME)
+
+%.o: %.cpp Replace.hpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+clean:
+	rm -f $(OBJS)
+
+fclean: clean
+	rm -f $(NAME)
+
+re: fclean all
+
+.PHONY: all clean fclean re

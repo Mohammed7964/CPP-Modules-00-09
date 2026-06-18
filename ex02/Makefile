@@ -1,0 +1,21 @@
+NAME		= Array
+CXX			= c++
+CXXFLAGS	= -Wall -Wextra -Werror -std=c++98
+SRCS		= main.cpp
+OBJS		= $(SRCS:.cpp=.o)
+
+all: $(NAME)
+
+main.o: main.cpp Array.hpp Array.tpp
+	$(CXX) $(CXXFLAGS) -c main.cpp -o main.o
+
+$(NAME): $(OBJS)
+	$(CXX) $(CXXFLAGS) $(OBJS) -o $(NAME)
+
+clean:
+	rm -f $(OBJS)
+
+fclean: clean
+	rm -f $(NAME)
+
+re: fclean all

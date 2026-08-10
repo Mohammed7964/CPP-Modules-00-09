@@ -18,14 +18,6 @@ PmergeMe &PmergeMe::operator=(const PmergeMe &rhs)
 PmergeMe::~PmergeMe() {
 }
 
-const char* PmergeMe::parse::what() const throw() {
-    return "Error";
-}
-
-void PmergeMe::set_original(std::vector<int> ori) {
-    originale = ori;
-}
-
 void PmergeMe::set_original(std::vector<int> ori)
 {
     originale = ori;

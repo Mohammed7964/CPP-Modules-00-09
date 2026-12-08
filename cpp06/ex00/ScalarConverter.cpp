@@ -49,7 +49,7 @@ static float type_float(const std::string& str)
 
 static int is_pseudo_literals(const std::string& str)
 {
-    if (str == "nan")
+    if (str == "nan" || str == "nanf")
     {
         std::cout << "char: impossible" << std::endl;
         std::cout << "int: impossible" << std::endl;
@@ -57,7 +57,7 @@ static int is_pseudo_literals(const std::string& str)
         std::cout << "double: nan" << std::endl;
         return 0;
     }
-    if (str == "+inf")
+    if (str == "+inf" || str == "+inff")
     {
         std::cout << "char: impossible" << std::endl;
         std::cout << "int: impossible" << std::endl;
@@ -65,7 +65,7 @@ static int is_pseudo_literals(const std::string& str)
         std::cout << "double: +inf" << std::endl;
         return 0;
     }
-    if (str == "-inf")
+    if (str == "-inf" || str == "-inff")
     {
         std::cout << "char: impossible" << std::endl;
         std::cout << "int: impossible" << std::endl;

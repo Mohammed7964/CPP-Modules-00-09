@@ -54,7 +54,7 @@ static int is_pseudo_literals(const std::string& str)
         std::cout << "char: impossible" << std::endl;
         std::cout << "int: impossible" << std::endl;
         std::cout << "float: nanf" << std::endl;
-        std::cout << "double nan" << std::endl;
+        std::cout << "double: nan" << std::endl;
         return 0;
     }
     if (str == "+inf")
@@ -62,7 +62,7 @@ static int is_pseudo_literals(const std::string& str)
         std::cout << "char: impossible" << std::endl;
         std::cout << "int: impossible" << std::endl;
         std::cout << "float: +inff" << std::endl;
-        std::cout << "double +inf" << std::endl;
+        std::cout << "double: +inf" << std::endl;
         return 0;
     }
     if (str == "-inf")
@@ -70,7 +70,7 @@ static int is_pseudo_literals(const std::string& str)
         std::cout << "char: impossible" << std::endl;
         std::cout << "int: impossible" << std::endl;
         std::cout << "float: -inff" << std::endl;
-        std::cout << "double -inf" << std::endl;
+        std::cout << "double: -inf" << std::endl;
         return 0;
     }
     return 1;

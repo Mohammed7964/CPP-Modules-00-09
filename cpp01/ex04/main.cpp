@@ -20,7 +20,7 @@ int main(int ac, char **av)
     if (ac != 4)
     {
         std::cout << "argument is not valid" << std::endl;
-        return 0;
+        return 1;
     }
     std::string filename = av[1];
     std::string s1 = av[2];
@@ -29,7 +29,7 @@ int main(int ac, char **av)
     if (!file.is_open())
     {
         std::cout << "failed to open the file." << std::endl;
-        return 0; 
+        return 1;
     }
     std::string content;
     std::ostringstream ss;
@@ -45,5 +45,5 @@ int main(int ac, char **av)
     }
     ofs << replaced;
     ofs.close();
-    return 1;
+    return 0;
 }

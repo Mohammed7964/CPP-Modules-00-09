@@ -106,13 +106,13 @@ void BitcoinExchange::processInput(std::string const & filename)
 			continue;
 		}
 		std::map<std::string, float>::const_iterator it = database.lower_bound(datestr);
-    	if (it == database.begin() && datestr < it->first)
+		if (it == database.begin() && datestr < it->first)
 		{
-        	std::cout << "Error: bad input => " << datestr << std::endl;
-        	continue;
-    	}
-    	if (it == database.end() || it->first != datestr)
-        	--it;
+			std::cout << "Error: bad input => " << datestr << std::endl;
+			continue;
+		}
+		if (it == database.end() || it->first != datestr)
+			--it;
 		float price = it->second;
 		float result = value * price;
 		std::cout << datestr << " => " << value << " = " << result << std::endl;

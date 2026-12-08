@@ -121,7 +121,7 @@ static void print_float(double value)
     else
     {
         std::cout.unsetf(std::ios_base::floatfield);
-        std::cout << std::setprecision(2) << static_cast<float>(value) << "f" << std::endl;
+        std::cout << std::setprecision(7) << static_cast<float>(value) << "f" << std::endl;
     }
 }
 
@@ -134,7 +134,7 @@ static void print_double(double value)
     else
     {
         std::cout.unsetf(std::ios_base::floatfield);
-        std::cout << std::setprecision(2) << value << std::endl;
+        std::cout << std::setprecision(15) << value << std::endl;
     }
 }
 void ScalarConverter::convert(const std::string& literal)

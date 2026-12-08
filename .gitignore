@@ -1,4 +1,6 @@
 *.o
+*.opp
 .vscode/
 .DS_Store
 *.replace
+*_shrubbery
